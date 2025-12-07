@@ -1,0 +1,5 @@
+{
+  "name": "PixelPerfect Resizer",
+  "description": "A professional client-side image resizing tool. Upload images, adjust dimensions by percentage or fixed pixels while maintaining aspect ratio, and download instantly without server uploads.",
+  "requestFramePermissions": []
+}
